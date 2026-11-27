@@ -23,6 +23,7 @@ namespace Impostor.Server.Account
         private const int HostKey = 0;
         private const int AliasAttempts = 16;
 
+        // The EOS token a session is built from does not live longer than this.
         private static readonly TimeSpan SessionLifetime = TimeSpan.FromHours(1);
         private static readonly TimeSpan HostLifetime = TimeSpan.FromSeconds(15);
 
@@ -131,7 +132,7 @@ namespace Impostor.Server.Account
             return target;
         }
 
-        public bool TryExpectHost(AccountSession session) => Enqueue(HostKey, session, HostKey, HostLifetime < _codeLifetime ? HostLifetime : _codeLifetime);
+        public bool TryExpectHost(AccountSession session) => Enqueue(HostKey, session, HostKey, _codeLifetime > HostLifetime ? HostLifetime : _codeLifetime);
 
         public bool TryExpectJoin(AccountSession session, int target) => Enqueue(target, session, target, _codeLifetime);
 
