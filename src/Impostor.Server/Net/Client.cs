@@ -3,6 +3,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using Impostor.Api;
 using Impostor.Api.Config;
+using Impostor.Api.Events.Managers;
 using Impostor.Api.Games;
 using Impostor.Api.Innersloth;
 using Impostor.Api.Innersloth.GameOptions;
@@ -12,6 +13,7 @@ using Impostor.Api.Net.Messages;
 using Impostor.Api.Net.Messages.C2S;
 using Impostor.Api.Net.Messages.S2C;
 using Impostor.Hazel;
+using Impostor.Server.Events.Player;
 using Impostor.Server.Net.Manager;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
@@ -25,8 +27,9 @@ namespace Impostor.Server.Net
         private readonly ClientManager _clientManager;
         private readonly GameManager _gameManager;
         private readonly ICustomMessageManager<ICustomRootMessage> _customMessageManager;
+        private readonly IEventManager _eventManager;
 
-        public Client(ILogger<Client> logger, IOptions<AntiCheatConfig> antiCheatOptions, ClientManager clientManager, GameManager gameManager, ICustomMessageManager<ICustomRootMessage> customMessageManager, string name, GameVersion gameVersion, Language language, QuickChatModes chatMode, PlatformSpecificData platformSpecificData, IHazelConnection connection)
+        public Client(ILogger<Client> logger, IOptions<AntiCheatConfig> antiCheatOptions, ClientManager clientManager, GameManager gameManager, ICustomMessageManager<ICustomRootMessage> customMessageManager, IEventManager eventManager, string name, GameVersion gameVersion, Language language, QuickChatModes chatMode, PlatformSpecificData platformSpecificData, IHazelConnection connection)
             : base(name, gameVersion, language, chatMode, platformSpecificData, connection)
         {
             _logger = logger;
@@ -34,6 +37,7 @@ namespace Impostor.Server.Net
             _clientManager = clientManager;
             _gameManager = gameManager;
             _customMessageManager = customMessageManager;
+            _eventManager = eventManager;
         }
 
         public override async ValueTask<bool> ReportCheatAsync(CheatContext context, CheatCategory category, string message)
@@ -421,6 +425,12 @@ namespace Impostor.Server.Net
                     return;
                 }
 
+                case MessageFlags.ReportPlayer:
+                {
+                    await OnReportPlayerAsync(reader);
+                    break;
+                }
+
                 case MessageFlags.SetActivePodType:
                 {
                     Message21SetActivePodType.Deserialize(reader, out _);
@@ -515,6 +525,42 @@ namespace Impostor.Server.Net
             }
 
             return true;
+        }
+
+        private async ValueTask OnReportPlayerAsync(IMessageReader reader)
+        {
+            Message17ReportPlayerC2S.Deserialize(reader, out var gameId, out var reportedClientId, out var reason);
+            var reporterPlayer = Player;
+            var reporterControl = reporterPlayer?.Character;
+            var currentGame = reporterPlayer?.Game;
+            var isCurrentGame = currentGame != null && currentGame.Code.Value == gameId;
+            var reportedClient = isCurrentGame
+                ? _clientManager.Clients.FirstOrDefault(c => c.Id == reportedClientId && c.Player?.Game == currentGame)
+                : null;
+
+            var outcome = ReportOutcome.NotReportedUnknown;
+            if (isCurrentGame && reporterPlayer != null && reporterControl != null)
+            {
+                var reportEvent = new PlayerReportEvent(currentGame!, reporterPlayer, reporterControl, reportedClient, reason);
+
+                await _eventManager.CallAsync(reportEvent);
+
+                outcome = reportEvent.Outcome;
+            }
+
+            _logger.LogInformation(
+                "{Reporter} ({ReporterFriendCode}) reported {Reported} ({ReportedFriendCode}) Reason={Reason} Game={Game} Outcome={Outcome}",
+                Name,
+                string.IsNullOrEmpty(FriendCode) ? "unknown" : FriendCode,
+                reportedClient?.Name ?? "unknown",
+                reportedClient?.FriendCode ?? "unknown",
+                reason,
+                isCurrentGame ? currentGame!.Code.ToString() : gameId.ToString(),
+                outcome);
+
+            using var response = MessageWriter.Get(MessageType.Reliable);
+            Message17ReportPlayerS2C.Serialize(response, reportedClientId, reason, outcome, reportedClient?.Name ?? string.Empty);
+            await Connection.SendAsync(response);
         }
 
         /// <summary>
