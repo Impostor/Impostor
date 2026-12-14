@@ -1,1 +1,18 @@
-{}
+{
+    "Error": "Une erreur interne du serveur est survenue. Consultez la console du serveur pour obtenir plus d'informations. Si le problème persiste, veuillez le signaler sur le dépôt GitHub d'Impostor.",
+    "ClientOutdated": "Veuillez mettre à jour votre jeu pour rejoindre ce salon.",
+    "ClientTooNew": "Votre version du jeu est trop récente pour ce salon. Veuillez revenir à une version antérieure du jeu pour le rejoindre.",
+    "Destroyed": "La partie que vous avez tenté de rejoindre est en cours de fermeture. Veuillez créer une nouvelle partie.",
+    "UsernameLength": "Votre nom d'utilisateur est trop long. Veuillez le raccourcir.",
+    "UsernameIllegalCharacters": "Votre nom d'utilisateur contient des caractères non autorisés, veuillez les supprimer.",
+    "VersionClientTooOld": "Veuillez mettre à jour votre jeu pour accéder à ce serveur.",
+    "VersionServerTooOld": "Votre version du jeu est trop récente. Veuillez mettre à jour votre serveur Impostor pour pouvoir jouer.",
+    "VersionUnsupported": "Votre version du jeu n'est pas prise en charge. Veuillez mettre à jour votre jeu et/ou votre serveur Impostor.",
+    "UdpMatchmakingUnsupported": "Désolé, la recherche de parties via UDP n'est plus prise en charge.\nConsultez la <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190>documentation d'Impostor</link> pour savoir comment migrer vers la recherche de parties via HTTP",
+    "HostAuthorityUnsupported": "Votre client demande l'autorité de l'hôte, mais cette fonctionnalité n'est pas activée sur ce serveur Impostor.",
+    "InvalidClient": "Le client se trouve dans un état non valide.",
+    "InvalidLimbo": "État transitoire non valide lors de la connexion à la partie.",
+    "UnknownError": "Erreur inconnue.",
+    "CheatBanned": "Vous avez été banni du salon pour avoir triché.\nPour toute question, contactez l'administrateur du serveur et communiquez-lui le code suivant : {0}.",
+    "CheatKicked": "Vous avez été expulsé du salon pour avoir triché.\nPour toute question, contactez l'administrateur du serveur et communiquez-lui le code suivant : {0}."
+}
