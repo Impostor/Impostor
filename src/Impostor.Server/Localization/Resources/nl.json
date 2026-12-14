@@ -1,1 +1,18 @@
-{}
+{
+    "Error": "Er was een interne serverfout. Bekijk de server console voor meer informatie. Rapporteer het probleem op de Impostor GitHub als het vaker voorkomt.",
+    "ClientOutdated": "Update alsjeblieft jouw spel om in deze lobby te spelen.",
+    "ClientTooNew": "Jouw spel heeft een te nieuwe versie voor deze lobby. Als je in deze lobby wil spelen, moet je jouw spel downgraden.",
+    "Destroyed": "Het spel waarin je probeerde te spelen word net opgeruimd. Creëer alsjeblieft een nieuw spel.",
+    "UsernameLength": "Jouw spelersnaam is te lang, maak hem alsjeblieft korter.",
+    "UsernameIllegalCharacters": "Jouw spelersnaam bevat illegale karakters, verwijder deze alsjeblieft.",
+    "VersionClientTooOld": "Update alsjeblieft jouw spel om op deze server te spelen.",
+    "VersionServerTooOld": "Jouw spel is te nieuw om op deze server te spelen, update jouw Impostor server om te kunnen spelen.",
+    "VersionUnsupported": "De versie van jouw spel word niet ondersteund, update jouw spel en/of de Impostor server.",
+    "UdpMatchmakingUnsupported": "Sorry, UDP Matchmaking word niet meer ondersteund.\nZie de <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190>Impostor documentatie</link> om te zien hoe je naar HTTP Matchmaking kan overstappen",
+    "HostAuthorityUnsupported": "Jouw spel vraagt om hostautoriteit, en dat is niet toegestaan op deze Impostor server.",
+    "InvalidClient": "Spel is in een ongeldige staat.",
+    "InvalidLimbo": "Ongeldige limbostaat toen je werd toegevoegd aan het spel.",
+    "UnknownError": "Onbekende fout.",
+    "CheatBanned": "We denken dat je valsspeelt en bent daarom uit de lobby verbannen.\nVoor meer informatie, contacteer jouw serverbeheerder en deel deze code: {0}.",
+    "CheatKicked": "We denken dat je valsspeelt en bent daarom uit de lobby gezet.\nVoor meer informatie, contacteer jouw serverbeheerder en deel deze code: {0}."
+}
