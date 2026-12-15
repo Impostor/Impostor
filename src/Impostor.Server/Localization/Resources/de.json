@@ -1,1 +1,17 @@
-{}
+{
+    "Error": "Es gab einen Internen serverfehler. Schaue bitte auf die Konsole für mehr information. Bitte melde diesen Fehler auf dem Impostor GitHub wenn dieser fehler weiterhin vorkommt.",
+    "ClientOutdated": "Bitte aktuallisiere dein Spiel um in dieser lobby spielen zu können.",
+    "ClientTooNew": "Deine Spiel-Version ist zu neu um dieser Lobby beitreten zu können. Falls du dieser Lobby beitreten möchtest dann benutze bitte eine Ältere Version des Spiels.",
+    "Destroyed": "Das Spiel dem du beitreten wolltest wird zerstört. Bitte erstelle ein neues Spiel.",
+    "UsernameLength": "Dein benutzername ist zu lang, bitte verkürze ihn.",
+    "UsernameIllegalCharacters": "Dein Benutzername beinhaltet illegale zeichen, bitte entferne sie.",
+    "VersionClientTooOld": "Bitte aktuallisiere dein Spiel um auf diesem server zu spielen.",
+    "VersionServerTooOld": "Deine Version ist zu neu, bitte aktuallisiere deinen Impostor server um zu Spielen.",
+    "VersionUnsupported": "Deine version ist nicht unterstützt, bitte aktuallisiere dein Spiel und/oder Impostor server.",
+    "UdpMatchmakingUnsupported": "Entschuldigung, UDP Spielsuche ist nicht mehr unterstützt.\nSiehe hier: <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190>Impostor documentation</link> wie du zu HTTP Spielsuche migrieren kannst.",
+    "InvalidClient": "Client ist in einem ungültigen Status.",
+    "InvalidLimbo": "Ungültiger limbo status wäharend des beitretens.",
+    "UnknownError": "Unbekannter Fehler.",
+    "CheatBanned": "Du wurdest beim Schummeln erwischt und von der Lobby gebannt.\nFür fragen, bitte kontaktiere den Server admin und teile den folgenden code: {0}.",
+    "CheatKicked": "Du wurdest beim Schummeln erwischt und bis aus der Lobby geflogen.\nFür fragen, bitte kontaktiere den Server admin und teile den folgenden code: {0}."
+}
