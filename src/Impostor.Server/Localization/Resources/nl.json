@@ -8,7 +8,7 @@
     "VersionClientTooOld": "Update alsjeblieft jouw spel om op deze server te spelen.",
     "VersionServerTooOld": "Jouw spel is te nieuw om op deze server te spelen, update jouw Impostor server om te kunnen spelen.",
     "VersionUnsupported": "De versie van jouw spel word niet ondersteund, update jouw spel en/of de Impostor server.",
-    "UdpMatchmakingUnsupported": "Sorry, UDP Matchmaking word niet meer ondersteund.\nZie de <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190>Impostor documentatie</link> om te zien hoe je naar HTTP Matchmaking kan overstappen",
+    "UdpMatchmakingUnsupported": "Sorry, UDP Matchmaking word niet meer ondersteund.\nZie de <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190>Impostor documentatie</link> om te zien hoe je naar HTTP Matchmaking kan overstappen.",
     "HostAuthorityUnsupported": "Jouw spel vraagt om hostautoriteit, en dat is niet toegestaan op deze Impostor server.",
     "InvalidClient": "Spel is in een ongeldige staat.",
     "InvalidLimbo": "Ongeldige limbostaat toen je werd toegevoegd aan het spel.",
