@@ -8,7 +8,7 @@
     "VersionClientTooOld": "Veuillez mettre à jour votre jeu pour accéder à ce serveur.",
     "VersionServerTooOld": "Votre version du jeu est trop récente. Veuillez mettre à jour votre serveur Impostor pour pouvoir jouer.",
     "VersionUnsupported": "Votre version du jeu n'est pas prise en charge. Veuillez mettre à jour votre jeu et/ou votre serveur Impostor.",
-    "UdpMatchmakingUnsupported": "Désolé, la recherche de parties via UDP n'est plus prise en charge.\nConsultez la <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190>documentation d'Impostor</link> pour savoir comment migrer vers la recherche de parties via HTTP",
+    "UdpMatchmakingUnsupported": "Désolé, la recherche de parties via UDP n'est plus prise en charge.\nConsultez la <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190>documentation d'Impostor</link> pour savoir comment migrer vers la recherche de parties via HTTP.",
     "HostAuthorityUnsupported": "Votre client demande l'autorité de l'hôte, mais cette fonctionnalité n'est pas activée sur ce serveur Impostor.",
     "InvalidClient": "Le client se trouve dans un état non valide.",
     "InvalidLimbo": "État transitoire non valide lors de la connexion à la partie.",
