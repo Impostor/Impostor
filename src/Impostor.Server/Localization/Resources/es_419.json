@@ -1,1 +1,18 @@
-{}
+{
+    "Error": "Ocurrió un error interno del servidor. Revisa la consola del servidor para ver más detalles. Si sigue pasando, reporta el problema en el GitHub de Impostor.",
+    "ClientOutdated": "Por favor actualiza el juego para jugar en este lobby.",
+    "ClientTooNew": "Tu versión del juego es demasiado nueva para esta sala. Si quieres unirte, necesitas instalar una versión anterior.",
+    "Destroyed": "La partida a la que intentaste unirte se está destruyendo. Por favor, crea una nueva partida.",
+    "UsernameLength": "Tu nombre de usuario es demasiado largo. Por favor, acórtalo.",
+    "UsernameIllegalCharacters": "Tu nombre de usuario contiene caracteres no permitidos. Por favor, elimínalos.",
+    "VersionClientTooOld": "Por favor actualiza el juego para jugar en este servidor.",
+    "VersionServerTooOld": "Tu cliente es demasiado nuevo. Por favor, actualiza tu servidor de Impostor para poder jugar.",
+    "VersionUnsupported": "La versión de tu cliente no es compatible. Por favor, actualiza tu juego o tu servidor de Impostor, o ambos.",
+    "UdpMatchmakingUnsupported": "Lo sentimos, el matchmaking por UDP ya no es compatible.\nConsulta la <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190>documentación de Impostor</link> para saber cómo migrar al matchmaking por HTTP.",
+    "HostAuthorityUnsupported": "Tu cliente está solicitando autoridad de anfitrión, pero esta opción no está habilitada en este servidor de Impostor.",
+    "InvalidClient": "El cliente está en un estado no válido.",
+    "InvalidLimbo": "Estado de limbo no válido al unirse a la partida.",
+    "UnknownError": "Error Desconocido.",
+    "CheatBanned": "Se detectó que estás haciendo trampa y fuiste baneado de la sala.\nSi tienes dudas, contacta al administrador del servidor y compártele el siguiente código: {0}.",
+    "CheatKicked": "Se detectó que estás haciendo trampa y fuiste expulsado de la sala.\nSi tienes dudas, contacta al administrador del servidor y compártele el siguiente código: {0}."
+}
