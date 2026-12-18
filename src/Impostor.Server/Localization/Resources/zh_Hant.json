@@ -1,1 +1,18 @@
-{}
+{
+    "ClientOutdated": "請更新遊戲後再加入此房間。",
+    "Error": "伺服器發生內部錯誤。請查看伺服器控制台獲取詳細資料。如果問題持續發生, 請在 Impostor Github 上報告。",
+    "ClientTooNew": "你的遊戲版本高於此房間的版本, 請將遊戲降級後再加入。",
+    "UsernameLength": "你的用戶名稱過長, 請縮短。",
+    "Destroyed": "你嘗試加入的房間正在關閉, 請建立新房間。",
+    "UsernameIllegalCharacters": "你的用戶名稱包含不允許使用的字元, 請將其刪除。",
+    "VersionClientTooOld": "請更新遊戲後再連接此伺服器。",
+    "VersionServerTooOld": "你的用戶端版本過新, 請更新 Impostor 伺服器後再遊玩。",
+    "VersionUnsupported": "此用户端版本不受支持, 請更新遊戲或 Impostor 伺服器。",
+    "UdpMatchmakingUnsupported": "現已不再支持 UDP 配對。\n請參閱 <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190> Impostor 文件 </link>, 了解如何轉移到 HTTP 配對。",
+    "HostAuthorityUnsupported": "你的用戶端正在請求房主權限, 但此 Impostor 伺服器未啟用該模式。",
+    "InvalidClient": "用戶端處於無效狀態。",
+    "InvalidLimbo": "加入房間時的等待狀態無效。",
+    "UnknownError": "未知錯誤。",
+    "CheatBanned": "檢測到作弊行為, 你已被此房間封禁。\n如有疑問, 請聯絡伺服器管理員並提供以下代碼: {0} 。",
+    "CheatKicked": "檢測到作弊行為, 你已被移出此房間。\n如有疑問, 請聯絡伺服器管理員並提供以下代碼: {0} 。"
+}
