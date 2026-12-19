@@ -1,1 +1,18 @@
-{}
+{
+    "Error": "Houve um erro interno no servidor. Verifique o console para mais informações. Por favor denuncie o problema no GitHub do Impostor se continuar acontecendo.",
+    "ClientOutdated": "Por favor atualize seu jogo para entrar nesta sala.",
+    "ClientTooNew": "A versão do seu jogo é muito nova para esta sala. Se quiser entrar nesta sala, você terá que desatualizar seu jogo.",
+    "Destroyed": "A sala que você tentou entrar está sendo destruída. Por favor crie uma nova sala.",
+    "UsernameLength": "Seu nome é muito longo, por favor deixe-o mais curto.",
+    "UsernameIllegalCharacters": "Seu nome contém caracteres ilegais, por favor remova-os.",
+    "VersionClientTooOld": "Por favor atualize seu jogo para entrar neste servidor.",
+    "VersionServerTooOld": "A versão do seu jogo é muito nova, atualize seu servidor Impostor para jogar.",
+    "VersionUnsupported": "A versão do seu jogo não é suportada, por favor atualize seu jogo e/ou servidor Impostor.",
+    "UdpMatchmakingUnsupported": "Desculpe, matchmaking em UDP não é mais suportado.\nVeja <link=https://github.com/Impostor/Impostor/blob/master/docs/Upgrading.md#impostor-190>a documentação Impostor</link> em como migrar para o Matchmaking em HTTP.",
+    "HostAuthorityUnsupported": "Seu jogo está pedindo autoridade de hóspede, que não está ativa neste servidor Impostor.",
+    "InvalidClient": "Jogo está em um estado inválido.",
+    "InvalidLimbo": "Estado limbo inválido enquanto entrando.",
+    "UnknownError": "Erro desconhecido.",
+    "CheatBanned": "Você foi pego usando cheats e foi banido da sala.\nPara perguntas, contate o administrador do servidor e compartilhe o seguinte código: {0}.",
+    "CheatKicked": "Você foi pego usando cheats e foi expulso da sala.\nPara perguntas, contate o administrador do servidor e compartilhe o seguinte código: {0}."
+}
